@@ -1,2 +1,0 @@
-# aichat
-Venlks/My-AI

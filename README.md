@@ -1,7 +1,7 @@
 <p align="center"><img src="icon.svg" width="128" alt="AI Chat"></p>
 <h1 align="center">AI Chat</h1>
 <p align="center">
-<a href="https://github.com/Venlks/aichat/releases/download/ChatAiApi/app-debug.apk"><img src="https://img.shields.io/badge/Скачать_APK-Download-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Скачать APK"></a>
+<a href="https://github.com/Venlks/aichat/releases/download/ChatAi/app-debug.apk"><img src="https://img.shields.io/badge/Скачать_APK-Download-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Скачать APK"></a>
 </p>
 <p align="center">Android 7.0+</p>
 

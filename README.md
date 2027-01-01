@@ -1,32 +1,34 @@
 <p align="center"><img src="icon.svg" width="128" alt="AI Chat"></p>
 <h1 align="center">AI Chat</h1>
 <p align="center">
-<a href="https://github.com/Venlks/aichat/releases/download/ChatAi/app-debug.apk"><img src="https://img.shields.io/badge/Скачать_APK-Download-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Скачать APK"></a>
+<a href="https://github.com/Venlks/aichat/releases/download/ChatAi/app-debug.apk"><img src="https://img.shields.io/badge/Скачать_APK-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Скачать APK"></a>
+<a href="https://venlks.github.io/aichat/"><img src="https://img.shields.io/badge/Открыть_в_браузере-B79CFF?style=for-the-badge" alt="Открыть в браузере"></a>
 </p>
-<p align="center">Android 7.0+</p>
 
 ## 🇷🇺 Русский
 
-Простой AI-чат для Android с тёмным интерфейсом. Работает с Groq и другими OpenAI-совместимыми API.
+AI-чат для Android и веб-версия для iPhone. Сделан с телефона с помощью ИИ.
 
-- 💬 Анимации, индикатор набора и эффект печати
-- 🎭 Имя бота, системный промпт и креативность
-- 📋 Загрузка списка моделей или ручной ввод ID
-- 🗑️ Очистка истории
+- ✨ Дизайн «жидкое стекло» и 5 тем
+- ☰ История чатов
+- 🎭 Настройка характера бота
+- 🎵 Простые инструментальные мелодии без ключа
+- 🎨 Генерация картинок
+- 📎 Фото и текстовые файлы (для фото нужна vision-модель)
 
-**Установка:** скачайте APK из раздела **Releases**, установите, откройте ⚙, введите свой API-ключ и выберите модель.
-
-**Сборка:** откройте **Actions → Build APK → Run workflow**, затем скачайте `AiChat-apk`.
+**Начало:** получите бесплатный ключ на [console.groq.com](https://console.groq.com/keys) и отправьте его сообщением в чат.
 
 ## 🇬🇧 English
 
-A simple dark-themed AI chat for Android. Works with Groq and other OpenAI-compatible APIs. The app interface is in Russian.
+An AI chat for Android with a web version for iPhone. Built from a phone with the help of AI. The interface is in Russian.
 
-- 💬 Animations, typing indicator and typewriter effect
-- 🎭 Bot name, system prompt and temperature
-- 📋 Load the model list or enter a model ID
-- 🗑️ Clear history
+- ✨ “Liquid glass” design and 5 themes
+- ☰ Chat history
+- 🎭 Custom bot personality
+- 🎵 Simple instrumental tunes, no key needed
+- 🎨 Image generation
+- 📎 Photos and text files (photos need a vision model)
 
-**Install:** download the APK from **Releases**, install it, open ⚙, enter your API key and choose a model.
+**Start:** get a free key at [console.groq.com](https://console.groq.com/keys) and send it as a chat message.
 
-**Build:** open **Actions → Build APK → Run workflow**, then download `AiChat-apk`.
+⭐ Понравилось? Поставьте звезду! / Like it? Give it a star!
